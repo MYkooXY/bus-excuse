@@ -1,6 +1,6 @@
 import os
 
-SENTENCE = "Sorry, I saw you raise your hand in my mirror but the lady with the soup pot had just pulled the cord twice and my schedule said if I braked for both of you I'd be the one explaining myself at the depot."
+SENTENCE = "Sorry, I saw you waving in my mirror, but the lady balancing a soup pot had just yanked the cord twice and my timetable said braking for both of you would leave me explaining myself at the depot."
 
 def main():
     print(SENTENCE)
